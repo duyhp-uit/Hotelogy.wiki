@@ -1,4 +1,4 @@
-## * Error: Can not connect LAN server using physical device 
+## * Error: Can not connect LAN Expo server using physical device 
 ### _** On Windows**_
 - Config IP LAN network correctly: 
 
