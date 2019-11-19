@@ -6,7 +6,7 @@
 
 `set REACT_NATIVE_PACKAGER_HOSTNAME='192.168.x.x'` (Your ip address)
 
-**2. Delete virtual box if exist**
+**2. Disable virtual box if existed**
 
 Control Panel -> Network and Internet -> View network status and task -> Change adapter settings -> Disable all VirtualBox Network
  
