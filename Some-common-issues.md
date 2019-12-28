@@ -11,4 +11,4 @@
 Control Panel -> Network and Internet -> View network status and task -> Change adapter settings -> Disable all VirtualBox Network
  
 
-
+**. Turn off firewall
